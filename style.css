@@ -1,0 +1,161 @@
+.nav{
+    background-color:cornflowerblue;
+    display:flex;
+    font-size:large;
+    color: white;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+
+}
+.button{
+    border-radius: 30px;
+    background-color: gainsboro;
+    padding: 5px;
+    width: 80px;
+}
+.nav2{
+    display: flex;
+    gap:30px;
+    justify-content:space-evenly;
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+.button2{
+    width: 100px;
+    height: 30px;
+    margin-top: 5px;
+    border-radius: 30px;
+    background-color: darkblue;
+    color: white;
+}
+.text{
+    font-size: xx-large;
+    white-space: 5px;
+}
+.body{
+    text-align: center;
+    color: white;
+    padding-top: 30px;
+    background-color: darkslateblue;
+    
+}
+.box1{
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+    font-size:large;
+
+}
+
+.nav{
+    background-color:purple;
+    display:flex;
+    font-size:large;
+    color: white;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+
+}
+.button{
+    border-radius: 30px;
+    background-color: gainsboro;
+    padding: 10px;
+    width: 80px;
+}
+.nav2{
+    display: flex;
+    gap:30px;
+    justify-content:space-evenly;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.button2{
+    width: 100px;
+    height: 30px;
+    margin-top: 5px;
+    border-radius: 30px;
+    background-color: darkblue;
+    color: white;
+}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+
+    .blue-section {
+      background-color: #3a8dde; 
+      color: white;
+      height: 100vh; 
+      width: 100%;   
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .blue-section h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .blue-section p {
+      font-size: 1.2rem;
+      margin: 5px 0 20px 0;
+    }
+
+
+    .video-container {
+      width: 80%;
+      max-width: 800px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .video-container iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+    }
+
+    /* Stress-free */
+
+    .Stress-free{
+        background-color: white;
+    }
+    .free{
+        color: #3a8dde ;
+        font-size: xx-large;
+        font-weight: bold;
+        border: none;
+        text-align: center;
+
+    }
+    #free{
+        margin-top: 20px;
+    }
+    .color{
+        color: gray;
+        text-align: center;
+        font-weight: bold;
+        font-size: x-large;
+        gap: 20%;
+        
+    }
+    #color{
+        border: none;
+        margin-top: 40px;
+        
+
+    }
