@@ -1,34 +1,123 @@
+*{
+    text-decoration: none;
+}
+
 .nav{
     background-color:cornflowerblue;
     display:flex;
     font-size:large;
     color: white;
-    justify-content: center;
-    gap: 50px;
+    justify-content: space-evenly;
     padding: 20px;
+    align-items: center;
+    gap: 50px;
+}
 
-}
-.button{
-    border-radius: 30px;
-    background-color: gainsboro;
-    padding: 5px;
-    width: 80px;
-}
-.nav2{
+
+.ebook_container{
+    background-color:rgb(143, 47, 143);
+    text-align: center;
+    align-items: center;
     display: flex;
-    gap:30px;
-    justify-content:space-evenly;
-    margin-top: 20px;
-    padding-bottom: 10px;
+    justify-content: center;
+    padding: 20px;
+    color: white;
+    font-size: medium;
 }
-.button2{
+.ebook_button{
+    position: relative;
+    left: 250px;
+    padding: 10px;
     width: 100px;
-    height: 30px;
-    margin-top: 5px;
+    border-radius: 20px;
+}
+.ebook_container_navigation{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px;
+    align-items: center;
+    background-color: aliceblue;
+    position: sticky;
+    top: 0;
+}
+.navigation_Links{
+    display: flex;
+    gap: 25px;
+    
+}
+.navigation_Links_button_container{
+    display: flex;
+    gap: 10px;
+}
+.navigation_Links_button{
+    background-color: rgb(37, 37, 118);
+     width: 150px;
+    padding: 10px;
     border-radius: 30px;
-    background-color: darkblue;
     color: white;
 }
+#navigation_Links_button1{
+    background-color:rgb(209, 18, 209);
+}
+
+.easy{
+    color: rgb(48, 48, 160);
+    text-align: center;
+    padding-top: 50px;
+}
+.easy2{
+    padding-top: 50px;
+    text-align: center;
+    font-size: x-large;
+    
+}
+
+.Experience{
+    background-color: cornflowerblue;
+    color: white;
+    padding: 50px;
+    text-align: center;
+    margin: 20px;
+}
+.talkbutton{
+    padding: 15px;
+    border-radius: 30px;
+    background-color:rgb(174, 31, 174);
+    color: white;
+    margin-top: 50px;
+    width: 200px;
+}
+.Online_Proctoring{
+    text-align: center;
+    font-size:large;
+    padding: 30px;
+    color: darkslateblue;
+}
+
+.boxmodel{
+    display: flex;
+     justify-content: space-evenly;
+     box-shadow: 0 6px 40px white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .text{
     font-size: xx-large;
     white-space: 5px;
@@ -48,37 +137,9 @@
 
 }
 
-.nav{
-    background-color:purple;
-    display:flex;
-    font-size:large;
-    color: white;
-    justify-content: center;
-    gap: 50px;
-    padding: 20px;
 
-}
-.button{
-    border-radius: 30px;
-    background-color: gainsboro;
-    padding: 10px;
-    width: 80px;
-}
-.nav2{
-    display: flex;
-    gap:30px;
-    justify-content:space-evenly;
-    margin-top: 20px;
-    margin-bottom: 10px;
-}
-.button2{
-    width: 100px;
-    height: 30px;
-    margin-top: 5px;
-    border-radius: 30px;
-    background-color: darkblue;
-    color: white;
-}
+
+
     * {
       margin: 0;
       padding: 0;
